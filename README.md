@@ -7,3 +7,6 @@ Fiz para aprender Python e Streamlit, com ajuda de IA.
 
     pip install -r requirements.txt
     streamlit run app.py
+
+## Teste aqui
+https://guarda-roupa-shap73qqpux7w8zw3yvxx9.streamlit.app/
